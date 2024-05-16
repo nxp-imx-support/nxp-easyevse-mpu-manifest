@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+  <manifest>
+  <include name="imx-6.1.55-2.2.0_evse.xml" />
+  <remote name="nxp-easyevse-bitbucket" fetch="ssh://bitbucket.sw.nxp.com/projects/MICRSE"/>
+
+  <remove-project name="meta-nxp-easyevse-mpu" />
+  <project remote="nxp-easyevse-bitbucket" name="meta-nxp-easyevse-mpu" path="sources/meta-nxp-easyevse-mpu">
+    <linkfile src="tools/setup-imx-easyevse.sh" dest="imx-setup-easyevse.sh"/>
+  </project>
+
+  <project remote="nxp-easyevse-bitbucket" revision="internal-bitbucket" name="meta-nxp-easyevse-mpu" path="sources/meta-nxp-easyevse-mpu-dev"/>
+
+  </manifest>

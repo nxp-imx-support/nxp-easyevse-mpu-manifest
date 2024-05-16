@@ -18,7 +18,7 @@
   <remote name="ros" fetch="https://github.com/ros"/>
 
   <!-- Default revision and remote applicable to layer meta-nxp-easyevse-mpu -->
-  <default sync-j="2" revision="refs/tags/easyevse-mpu-2.0rc2" remote="imx-support"/>
+  <default sync-j="2" revision="refs/tags/easyevse-mpu-2.0rc3" remote="imx-support"/>
 
   <project name="poky" remote="yp" path="sources/poky" revision="a57506c46d92bf0767060102d2139be06d46f575" upstream="mickledore"/>
   <project name="meta-openembedded" remote="oe" path="sources/meta-openembedded" revision="922f41b39f364e5b6be596b4b51e0fb37ffe1971" upstream="mickledore" />
