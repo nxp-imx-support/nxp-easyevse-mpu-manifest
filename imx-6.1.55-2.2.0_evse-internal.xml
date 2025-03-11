@@ -8,6 +8,6 @@
     <linkfile src="tools/setup-imx-easyevse.sh" dest="imx-setup-easyevse.sh"/>
   </project>
 
-  <project remote="nxp-easyevse-bitbucket" revision="internal-bitbucket" name="meta-nxp-easyevse-mpu" path="sources/meta-nxp-easyevse-mpu-dev"/>
+  <project remote="nxp-easyevse-bitbucket" revision="internal-bitbucket-3.0" name="meta-nxp-easyevse-mpu" path="sources/meta-nxp-easyevse-mpu-dev"/>
 
   </manifest>
