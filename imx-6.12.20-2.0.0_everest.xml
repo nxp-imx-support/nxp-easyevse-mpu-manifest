@@ -56,6 +56,5 @@
 
   <project name="meta-nxp-gui-guider" remote="imx-support" path="sources/meta-nxp-gui-guider"  upstream="release/everest-mpu-1.0"/>
 
-  <!-- EVerest scarthgap 2025.12.1 -->
-  <project name="meta-everest" remote="everest" path="sources/meta-everest" revision="ad1b1e247b5d5ef29afcdb9477dd9dd229bb5537" upstream="scarthgap"/>
+  <project name="EVerest" remote="everest" path="sources/meta-everest/EVerest" revision="refs/tags/2026.02.0" upstream="main"/>
 </manifest>
