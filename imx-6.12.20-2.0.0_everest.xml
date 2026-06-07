@@ -17,7 +17,7 @@
 
 
   <!-- Default revision and remote applicable to NXP EVSE layers -->
-  <default sync-j="2" revision="release/everest-mpu-1.0" remote="imx-support"/>
+  <default sync-j="2" revision="release/everest-mpu-2.0" remote="imx-support"/>
 
 
   <project name="meta-arm"                remote="yp"        path="sources/meta-arm"            revision="42928dcc171629b495bbfcd8eda17ef6b8bdbfa3" upstream="walnascar"/>
@@ -48,13 +48,13 @@
   <project name="meta-nxp-demo-experience" remote="imx-support" path="sources/meta-nxp-demo-experience" revision="refs/tags/rel_imx_6.12.20_2.0.0" upstream="walnascar-6.12.20-2.0.0"/>
 
 
-  <project name="meta-nxp-everest-mpu" remote="imx-support" path="sources/meta-nxp-everest-mpu"  upstream="release/everest-mpu-1.0">
+  <project name="meta-nxp-everest-mpu" remote="imx-support" path="sources/meta-nxp-everest-mpu"  upstream="release/everest-mpu-2.0">
      <linkfile src="tools/setup-imx-everest.sh" dest="imx-setup-everest.sh"/>
   </project>
 
-  <project name="meta-nxp-evse-common-mpu" remote="imx-support" path="sources/meta-nxp-evse-common-mpu"  upstream="release/everest-mpu-1.0"/>
+  <project name="meta-nxp-evse-common-mpu" remote="imx-support" path="sources/meta-nxp-evse-common-mpu"  upstream="release/everest-mpu-2.0"/>
 
-  <project name="meta-nxp-gui-guider" remote="imx-support" path="sources/meta-nxp-gui-guider"  upstream="release/everest-mpu-1.0"/>
+  <project name="meta-nxp-gui-guider" remote="imx-support" path="sources/meta-nxp-gui-guider"  upstream="release/everest-mpu-2.0"/>
 
   <project name="EVerest" remote="everest" path="sources/meta-everest/EVerest" revision="refs/tags/2026.02.0" upstream="main"/>
 </manifest>

@@ -5,14 +5,14 @@
 
 
   <remove-project name="meta-nxp-everest-mpu" />
-  <project name="meta-nxp-everest-mpu" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-everest-mpu"  revision="develop/everest-mpu-2.0">
+  <project name="meta-nxp-everest-mpu" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-everest-mpu"  revision="release/everest-mpu-2.0">
      <linkfile src="tools/setup-imx-everest.sh" dest="imx-setup-everest.sh"/>
   </project>
 
   <remove-project name="meta-nxp-evse-common-mpu" />
-  <project name="meta-nxp-evse-common-mpu" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-evse-common-mpu"  revision="develop/everest-mpu-2.0"/>
+  <project name="meta-nxp-evse-common-mpu" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-evse-common-mpu"  revision="release/everest-mpu-2.0"/>
 
   <remove-project name="meta-nxp-gui-guider" />
-  <project name="meta-nxp-gui-guider" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-gui-guider"  revision="develop/everest-mpu-2.0"/>
+  <project name="meta-nxp-gui-guider" remote="nxp-easyevse-bitbucket" path="sources/meta-nxp-gui-guider"  revision="release/everest-mpu-2.0"/>
 
   </manifest>
